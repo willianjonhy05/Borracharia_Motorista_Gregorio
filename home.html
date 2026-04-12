@@ -279,22 +279,22 @@
                     <div class="social-media-wrapper">
                         <ul class="m-0 list-unstyled d-flex justify-content-sm-end gap-2">
                             <li>
-                                <a href="https://www.facebook.com/SeuPerfil" class="btn btn-outline-light bsb-btn-circle bsb-btn-circle" target="_blank">
+                                <a href="https://www.facebook.com/#" class="btn btn-outline-light bsb-btn-circle bsb-btn-circle" target="_blank">
                                     <i class="fa-brands fa-facebook"></i>
                                 </a>
                             </li>
                             <li>
-                                <a href="https://www.instagram.com/SeuPerfil" class="btn btn-outline-light bsb-btn-circle bsb-btn-circle" target="_blank">
+                                <a href="https://www.instagram.com/borracharia_gregorio/" class="btn btn-outline-light bsb-btn-circle bsb-btn-circle" target="_blank">
                                    <i class="fa-brands fa-instagram"></i>
                                 </a>
                             </li>
                             <li>
-                                <a href="https://wa.me/SEUNUMERO" class="btn btn-outline-light bsb-btn-circle bsb-btn-circle" target="_blank">
+                                <a href="https://wa.me/5586981785439" class="btn btn-outline-light bsb-btn-circle bsb-btn-circle" target="_blank">
                                    <i class="fa-brands fa-whatsapp"></i>
                                 </a>
                             </li>
                             <li>
-                                <a href="https://t.me/SeuPerfilTelegram" class="btn btn-outline-light bsb-btn-circle bsb-btn-circle" target="_blank">
+                                <a href="https://t.me/#" class="btn btn-outline-light bsb-btn-circle bsb-btn-circle" target="_blank">
                                     <i class="fa-brands fa-telegram"></i>
                                 </a>
                             </li>
@@ -310,7 +310,7 @@
         <div class="row gy-3 align-items-lg-center">
             <div class="col-12 col-lg-6 order-1 order-lg-0">
                 <div class="credit-wrapper d-block text-light fs-8 text-start">
-                    &copy; 2026. Gregorio Borracharia e Auto Servico LTDA. | CNPJ 22.338.423/0001-59
+                    &copy; <span id="ano-atual"></span>. Gregorio Borracharia e Auto Servico LTDA. | CNPJ 22.338.423/0001-59
                 </div>
             </div>
             <!-- Endereço, Telefone e Email -->
@@ -338,6 +338,13 @@
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/js/bootstrap.min.js"
         integrity="sha384-B0UglyR+jN6CkvvICOB2joaf5I4l3gm9GU6Hc1og6Ls7i6U/mkkaduKaBhlAXv9k"
         crossorigin="anonymous"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const anoAtual = new Date().getFullYear();
+            document.getElementById("ano-atual").textContent = anoAtual;
+        });
+    </script>        
 
 
 </body>
