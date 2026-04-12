@@ -227,6 +227,18 @@ header {
     color: #fff;
 }
 
+.btn-primary {
+    background-color: #9e1b32;
+    border-color: #9e1b32;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #d23754;
+    border-color: #d23754;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
 /* Tablet */
 @media (max-width: 991px) {
     .my-nav {
