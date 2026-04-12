@@ -8,7 +8,7 @@ function sendMessage() {
     var whatsappMessage = `Olá, meu nome é ${name}. Meu e-mail é ${email}. Meu telefone é ${phone}. Minha mensagem é: ${message}`;
     
     // Criar link para abrir o WhatsApp com a mensagem
-    var whatsappLink = `https://wa.me/5531999999999?text=${encodeURIComponent(whatsappMessage)}`;
+    var whatsappLink = `https://wa.me/5586999080635?text=${encodeURIComponent(whatsappMessage)}`;
     
     window.location.href = whatsappLink; // Redireciona para o WhatsApp
 }
